@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Avishek Fitness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 40px;
+    color: red;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.card {
+    background-color: #111;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    padding: 20px;
+    background-color: #111;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Transform Your Body in 90 Days 💪</h1>
+    <p>Online Coaching | Fat Loss | Muscle Gain</p>
+    <button>Start Your Transformation</button>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>Hi, I am Avishek. I help beginners build lean muscle and lose fat naturally. 
+    My mission is to transform 100+ bodies in 2026.</p>
+</section>
+
+<section>
+    <h2>My Services</h2>
+
+    <div class="card">
+        <h3>🔥 Fat Loss Plan</h3>
+        <p>Custom diet plan + Workout routine + Weekly check</p>
+    </div>
+
+    <div class="card">
+        <h3>💪 Muscle Gain Plan</h3>
+        <p>Vegetarian high protein diet + Training split + Supplement guide</p>
+    </div>
+
+    <div class="card">
+        <h3>🏆 Personal Coaching</h3>
+        <p>1-1 WhatsApp support + Form check + Monthly tracking</p>
+    </div>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <p>WhatsApp: Your Number Here</p>
+    <p>Instagram: @yourusername</p>
+</section>
+
+<footer>
+    <p>© 2026 Avishek Fitness | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
